@@ -1,0 +1,47 @@
+Feature,Importance,Cumulative Importance
+cat__Contract_Month-to-month,0.29382065,0.29382065
+cat__OnlineSecurity_No,0.14568526,0.4395059
+cat__TechSupport_No,0.0848381,0.524344
+cat__InternetService_Fiber optic,0.07721893,0.601563
+cat__PaymentMethod_Electronic check,0.04104508,0.64260805
+cat__Contract_Two year,0.038094863,0.6807029
+num__tenure,0.02337605,0.704079
+cat__PaperlessBilling_No,0.019924015,0.72400296
+cat__OnlineBackup_No,0.018549751,0.7425527
+cat__InternetService_No,0.01706373,0.75961643
+cat__OnlineSecurity_Yes,0.016569054,0.7761855
+cat__StreamingTV_Yes,0.016425807,0.7926113
+cat__PaperlessBilling_Yes,0.016268166,0.8088795
+cat__OnlineBackup_No internet service,0.015826963,0.82470644
+cat__StreamingMovies_Yes,0.01310952,0.83781594
+num__TotalCharges,0.011210393,0.8490263
+num__MonthlyCharges,0.011107257,0.8601336
+cat__MultipleLines_No,0.010587543,0.8707211
+cat__StreamingTV_No,0.0076269438,0.87834805
+cat__Dependents_No,0.0074023185,0.88575035
+cat__Partner_Yes,0.007119574,0.89286995
+cat__SeniorCitizen_0,0.0067796945,0.8996496
+cat__PaymentMethod_Credit card (automatic),0.006766875,0.9064165
+cat__Dependents_Yes,0.0065044235,0.9129209
+cat__PaymentMethod_Mailed check,0.006266168,0.91918707
+cat__OnlineSecurity_No internet service,0.0062060533,0.9253931
+cat__PaymentMethod_Bank transfer (automatic),0.005610823,0.9310039
+cat__Contract_One year,0.005601821,0.93660575
+cat__SeniorCitizen_1,0.0055829664,0.94218874
+cat__gender_Female,0.0053599915,0.94754875
+cat__OnlineBackup_Yes,0.0052796314,0.9528284
+cat__DeviceProtection_Yes,0.005279117,0.95810753
+cat__TechSupport_Yes,0.004825968,0.9629335
+cat__MultipleLines_No phone service,0.004798379,0.96773183
+cat__PhoneService_No,0.004559319,0.9722912
+cat__PhoneService_Yes,0.0043868325,0.976678
+cat__MultipleLines_Yes,0.0042079147,0.9808859
+cat__StreamingMovies_No,0.004158801,0.9850447
+cat__InternetService_DSL,0.004133921,0.98917866
+cat__gender_Male,0.00401317,0.99319184
+cat__Partner_No,0.003532375,0.9967242
+cat__DeviceProtection_No,0.0032755758,0.99999976
+cat__TechSupport_No internet service,0.0,0.99999976
+cat__DeviceProtection_No internet service,0.0,0.99999976
+cat__StreamingMovies_No internet service,0.0,0.99999976
+cat__StreamingTV_No internet service,0.0,0.99999976

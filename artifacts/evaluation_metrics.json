@@ -1,0 +1,24 @@
+{
+    "Model": "XGBoost",
+    "Threshold": 0.32,
+    "Accuracy": 0.7636621717530163,
+    "Precision": 0.5394990366088632,
+    "Recall": 0.7486631016042781,
+    "F1 Score": 0.6270996640537514,
+    "ROC-AUC": 0.8476297501872949,
+    "Average Precision": 0.6645795002144528,
+    "brier_score": 0.134730726480484,
+    "log_loss": 0.41326960921287537,
+    "brier_skill_score": 0.3090021909982953,
+    "expected_calibration_error": 0.022098967299193164,
+    "confusion_matrix": [
+        [
+            796,
+            239
+        ],
+        [
+            94,
+            280
+        ]
+    ]
+}

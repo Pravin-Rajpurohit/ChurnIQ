@@ -1,0 +1,144 @@
+{
+    "required_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "numerical_features": [
+        "tenure",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "categorical_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod"
+    ],
+    "data_types": {
+        "gender": "str",
+        "SeniorCitizen": "int64",
+        "Partner": "str",
+        "Dependents": "str",
+        "tenure": "int64",
+        "PhoneService": "str",
+        "MultipleLines": "str",
+        "InternetService": "str",
+        "OnlineSecurity": "str",
+        "OnlineBackup": "str",
+        "DeviceProtection": "str",
+        "TechSupport": "str",
+        "StreamingTV": "str",
+        "StreamingMovies": "str",
+        "Contract": "str",
+        "PaperlessBilling": "str",
+        "PaymentMethod": "str",
+        "MonthlyCharges": "float64",
+        "TotalCharges": "float64"
+    },
+    "allowed_categories": {
+        "gender": [
+            "Male",
+            "Female"
+        ],
+        "SeniorCitizen": [
+            0,
+            1
+        ],
+        "Partner": [
+            "No",
+            "Yes"
+        ],
+        "Dependents": [
+            "No",
+            "Yes"
+        ],
+        "PhoneService": [
+            "No",
+            "Yes"
+        ],
+        "MultipleLines": [
+            "No phone service",
+            "No",
+            "Yes"
+        ],
+        "InternetService": [
+            "DSL",
+            "Fiber optic",
+            "No"
+        ],
+        "OnlineSecurity": [
+            "No",
+            "Yes",
+            "No internet service"
+        ],
+        "OnlineBackup": [
+            "No",
+            "Yes",
+            "No internet service"
+        ],
+        "DeviceProtection": [
+            "Yes",
+            "No",
+            "No internet service"
+        ],
+        "TechSupport": [
+            "No",
+            "Yes",
+            "No internet service"
+        ],
+        "StreamingTV": [
+            "Yes",
+            "No",
+            "No internet service"
+        ],
+        "StreamingMovies": [
+            "Yes",
+            "No",
+            "No internet service"
+        ],
+        "Contract": [
+            "Month-to-month",
+            "Two year",
+            "One year"
+        ],
+        "PaperlessBilling": [
+            "No",
+            "Yes"
+        ],
+        "PaymentMethod": [
+            "Electronic check",
+            "Mailed check",
+            "Credit card (automatic)",
+            "Bank transfer (automatic)"
+        ]
+    }
+}

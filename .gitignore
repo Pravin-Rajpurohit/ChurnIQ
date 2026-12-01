@@ -1,0 +1,49 @@
+﻿
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Development backups
+requirements_backup/
+
+# Raw datasets
+data/raw/
+
+@'
+
+# Intermediate ML training artifacts
+models/*.pkl
+'@ | Add-Content -Path .gitignore -Encoding utf8
