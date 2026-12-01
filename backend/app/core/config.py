@@ -1,4 +1,3 @@
-
 from pathlib import Path
 from typing import Literal
 
@@ -17,18 +16,23 @@ class Settings(BaseSettings):
     api_prefix: str = "/api/v1"
 
     # Environment configuration
-    environment: Literal["development", "testing", "production"] = "development"
+    environment: Literal[
+        "development", "testing", "production"
+    ] = "development"
+
     debug: bool = False
 
     # CORS configuration
     cors_origins: list[str] = [
-    "http://localhost:5173",
-    "http://127.0.0.1:5173"
-]
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:8080",
+        "http://127.0.0.1:8080",
+        "https://churniq-frontend-b4wn.onrender.com",
+    ]
 
     # Batch prediction configuration
     max_upload_size_mb: int = 5
-
     max_batch_rows: int = 10000
 
     # Artifact directory
@@ -73,10 +77,3 @@ class Settings(BaseSettings):
 
 # Create a shared settings instance
 settings = Settings()
-
-
-# # CORS configuration
-# cors_origins: list[str] = [
-#     "http://localhost:5173",
-#     "http://127.0.0.1:5173"
-# ]
